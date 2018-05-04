@@ -1,8 +1,8 @@
 The useful-commands wiki includes useful commands for various tools.
 
 
-git:
-git init
-find . -name "*.hpp" -exec git add {} +
-find . -name "*.cpp" -exec git add {} +
-find . -name "{ALL_FILES}" -exec git add {} +
+**# git:**
+git init <\br>
+find . -name "*.hpp" -exec git add {} + <\br>
+find . -name "*.cpp" -exec git add {} + <\br>
+find . -name "{ALL_FILES}" -exec git add {} + <\br>
