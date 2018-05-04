@@ -1,8 +1,15 @@
 The useful-commands wiki includes useful commands for various tools.
 
 
-**# git:**
-git init <\br>
-find . -name "*.hpp" -exec git add {} + <\br>
-find . -name "*.cpp" -exec git add {} + <\br>
-find . -name "{ALL_FILES}" -exec git add {} + <\br>
+# git:
+
+**Create a git repo for code tracing & version control purpose.**
+
+git init
+
+find . -name "*.hpp" -exec git add {} +
+
+find . -name "*.cpp" -exec git add {} + 
+
+find . -name "{ALL_FILES}" -exec git add {} + 
+
